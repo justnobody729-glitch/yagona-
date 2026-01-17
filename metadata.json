@@ -1,0 +1,8 @@
+{
+  "name": "Nexus IT - Premium Web Solutions",
+  "description": "A high-end, modern portfolio and service platform for world-class IT and web development solutions, featuring an AI project consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
